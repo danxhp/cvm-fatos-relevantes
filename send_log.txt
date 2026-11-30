@@ -668,3 +668,7 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-11-30 21:30:38 | telegram | OK | TIMS3 | 1595056 | Fato Relevante | Incorporacao ISystems | chat 1496332324
 2026-11-30 21:30:39 | telegram | OK | TIMS3 | 1595085 | Fato Relevante | ISystems Incorporation | chat 1496332324
 2026-11-30 21:30:39 | telegram | OK | TIMS3 | 1595085 | Fato Relevante | ISystems Incorporation | chat 8369248929
+2026-11-30 22:25:24 | telegram | OK | ONCO3 | 1595166 | Fato Relevante | Decisão RE | chat 1496332324
+2026-11-30 22:25:24 | telegram | OK | ONCO3 | 1595166 | Fato Relevante | Decisão RE | chat 8369248929
+2026-11-30 22:25:25 | telegram | OK | ONCO3 | 1595165 | Fato Relevante | Reunião do Conselho de Administração Pedido de Convocação AGE | chat 1496332324
+2026-11-30 22:25:25 | telegram | OK | ONCO3 | 1595165 | Fato Relevante | Reunião do Conselho de Administração Pedido de Convocação AGE | chat 8369248929
