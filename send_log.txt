@@ -672,3 +672,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-11-30 22:25:24 | telegram | OK | ONCO3 | 1595166 | Fato Relevante | Decisão RE | chat 8369248929
 2026-11-30 22:25:25 | telegram | OK | ONCO3 | 1595165 | Fato Relevante | Reunião do Conselho de Administração Pedido de Convocação AGE | chat 1496332324
 2026-11-30 22:25:25 | telegram | OK | ONCO3 | 1595165 | Fato Relevante | Reunião do Conselho de Administração Pedido de Convocação AGE | chat 8369248929
+2026-12-01 11:35:50 | telegram | OK | VIVT3 | 1595244 | Aviso aos Acionistas | Dividendos/Juros sobre Capital Próprio | chat 1496332324
+2026-12-01 11:35:50 | telegram | OK | VIVT3 | 1595244 | Aviso aos Acionistas | Dividendos/Juros sobre Capital Próprio | chat 8369248929
