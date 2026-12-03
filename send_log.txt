@@ -676,3 +676,7 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-01 11:35:50 | telegram | OK | VIVT3 | 1595244 | Aviso aos Acionistas | Dividendos/Juros sobre Capital Próprio | chat 8369248929
 2026-12-01 22:55:27 | telegram | OK | ODPV3 | 1595655 | Comunicado ao Mercado | Atlântica Hospitais e Hospital Albert Einstein concluem operação para construção de hospital em São Paulo | chat 1496332324
 2026-12-01 22:55:28 | telegram | OK | ODPV3 | 1595655 | Comunicado ao Mercado | Atlântica Hospitais e Hospital Albert Einstein concluem operação para construção de hospital em São Paulo | chat 8369248929
+2026-12-03 21:30:47 | telegram | OK | COGN3 | 1596677 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 1496332324
+2026-12-03 21:30:48 | telegram | OK | COGN3 | 1596677 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
+2026-12-03 21:30:49 | telegram | OK | COGN3 | 1596675 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 1496332324
+2026-12-03 21:30:49 | telegram | OK | COGN3 | 1596675 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
