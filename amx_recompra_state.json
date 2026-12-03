@@ -43,17 +43,28 @@
       "remanente": 11409651293.0,
       "remanente_anterior": 11421202435.0,
       "tesoreria": 460500000.0
+    },
+    "11/2026": {
+      "acoes_dia": 950000.0,
+      "consistente": true,
+      "fecha": "30/11/2026",
+      "id": 1608249,
+      "importe_dia": 23036678.0,
+      "operacoes_dia": 8,
+      "remanente": 10995139038.0,
+      "remanente_anterior": 11018175716.0,
+      "tesoreria": 478000000.0
     }
   },
   "ultimo_fechamento": {
-    "acoes_dia": 500000.0,
+    "acoes_dia": 950000.0,
     "consistente": true,
-    "fecha": "30/10/2026",
-    "id": 1600578,
-    "importe_dia": 11551142.0,
-    "operacoes_dia": 11,
-    "remanente": 11409651293.0,
-    "remanente_anterior": 11421202435.0,
-    "tesoreria": 460500000.0
+    "fecha": "30/11/2026",
+    "id": 1608249,
+    "importe_dia": 23036678.0,
+    "operacoes_dia": 8,
+    "remanente": 10995139038.0,
+    "remanente_anterior": 11018175716.0,
+    "tesoreria": 478000000.0
   }
 }
