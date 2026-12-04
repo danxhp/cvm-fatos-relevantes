@@ -682,3 +682,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-03 21:30:49 | telegram | OK | COGN3 | 1596675 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
 2026-12-03 22:25:24 | telegram | OK | ANIM3 | 1596788 | Comunicado ao Mercado | Aquisição/Alienação de Participação Acionária Relevante | chat 1496332324
 2026-12-03 22:25:25 | telegram | OK | ANIM3 | 1596788 | Comunicado ao Mercado | Aquisição/Alienação de Participação Acionária Relevante | chat 8369248929
+2026-12-04 10:15:52 | telegram | OK | FLRY3 | 1596857 | Comunicado ao Mercado | Apresentação Fleury Investor Day 2026 | chat 1496332324
+2026-12-04 10:16:22 | telegram | FAIL | FLRY3 | 1596857 | Comunicado ao Mercado | Apresentação Fleury Investor Day 2026 | chat 8369248929: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot<TOKEN>/sendMessage (Caused by NewConnectionError("HTTPSConnection(host='api.telegram.org', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
