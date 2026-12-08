@@ -699,3 +699,7 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-08 21:35:26 | telegram | OK | COGN3 | 1598204 | Dados Econômico-Financeiros | Demonstrações Financeiras em Padrões Internacionais | chat 8369248929
 2026-12-08 21:45:32 | telegram | OK | COGN3 | 1598215 | Dados Econômico-Financeiros | Demonstrações Financeiras em Padrões Internacionais | chat 1496332324
 2026-12-08 21:45:33 | telegram | OK | COGN3 | 1598215 | Dados Econômico-Financeiros | Demonstrações Financeiras em Padrões Internacionais | chat 8369248929
+2026-12-08 21:55:33 | telegram | OK | ODPV3 | 1598218 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 1496332324
+2026-12-08 21:55:34 | telegram | OK | ODPV3 | 1598218 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
+2026-12-08 21:55:34 | telegram | OK | ODPV3 | 1598217 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 1496332324
+2026-12-08 21:55:34 | telegram | OK | ODPV3 | 1598217 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
