@@ -703,3 +703,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-08 21:55:34 | telegram | OK | ODPV3 | 1598218 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
 2026-12-08 21:55:34 | telegram | OK | ODPV3 | 1598217 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 1496332324
 2026-12-08 21:55:34 | telegram | OK | ODPV3 | 1598217 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
+2026-12-08 22:55:23 | telegram | OK | BLAU3 | 1598330 | Fato Relevante | Captação FINEP | chat 1496332324
+2026-12-08 22:55:24 | telegram | OK | BLAU3 | 1598330 | Fato Relevante | Captação FINEP | chat 8369248929
