@@ -695,3 +695,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-07 21:40:26 | telegram | OK | QUAL3 | 1597734 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
 2026-12-07 22:05:33 | telegram | OK | ANIM3 | 1597805 | Dados Econômico-Financeiros | Relatório de Rating - Moodys Local | chat 1496332324
 2026-12-07 22:05:34 | telegram | OK | ANIM3 | 1597805 | Dados Econômico-Financeiros | Relatório de Rating - Moodys Local | chat 8369248929
+2026-12-08 21:35:25 | telegram | OK | COGN3 | 1598204 | Dados Econômico-Financeiros | Demonstrações Financeiras em Padrões Internacionais | chat 1496332324
+2026-12-08 21:35:26 | telegram | OK | COGN3 | 1598204 | Dados Econômico-Financeiros | Demonstrações Financeiras em Padrões Internacionais | chat 8369248929
