@@ -721,3 +721,7 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-09 21:10:40 | telegram | OK | RDOR3 | 1598799 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
 2026-12-09 21:10:40 | telegram | OK | FLRY3 | 1598790 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 1496332324
 2026-12-09 21:10:41 | telegram | OK | FLRY3 | 1598790 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
+2026-12-09 22:20:30 | telegram | OK | ANIM3 | 1598931 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 1496332324
+2026-12-09 22:20:31 | telegram | OK | ANIM3 | 1598931 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
+2026-12-09 22:20:32 | telegram | OK | ANIM3 | 1598930 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 1496332324
+2026-12-09 22:20:32 | telegram | OK | ANIM3 | 1598930 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
