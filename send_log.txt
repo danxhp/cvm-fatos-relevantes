@@ -707,3 +707,9 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-08 22:55:24 | telegram | OK | BLAU3 | 1598330 | Fato Relevante | Captação FINEP | chat 8369248929
 2026-12-09 19:05:29 | telegram | OK | HAPV3 | 1598684 | Comunicado ao Mercado | Apresentação 3T26 PT e EN | chat 1496332324
 2026-12-09 19:05:30 | telegram | OK | HAPV3 | 1598684 | Comunicado ao Mercado | Apresentação 3T26 PT e EN | chat 8369248929
+2026-12-09 21:05:35 | telegram | OK | FLRY3 | 1598780 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 1496332324
+2026-12-09 21:05:35 | telegram | OK | FLRY3 | 1598780 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
+2026-12-09 21:05:36 | telegram | OK | YDUQ3 | 1598766 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 1496332324
+2026-12-09 21:05:36 | telegram | OK | YDUQ3 | 1598766 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
+2026-12-09 21:05:37 | telegram | OK | YDUQ3 | 1598760 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 1496332324
+2026-12-09 21:05:38 | telegram | OK | YDUQ3 | 1598760 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
