@@ -745,3 +745,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-10 21:05:40 | telegram | OK | HAPV3 | 1599442 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
 2026-12-10 21:05:41 | telegram | OK | HAPV3 | 1599437 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 1496332324
 2026-12-10 21:05:42 | telegram | OK | HAPV3 | 1599437 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
+2026-12-10 21:10:34 | telegram | OK | DASA3 | 1599463 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 1496332324
+2026-12-10 21:10:34 | telegram | OK | DASA3 | 1599463 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
