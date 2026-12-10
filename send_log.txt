@@ -731,3 +731,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-10 13:10:32 | telegram | OK | MATD3 | 1599119 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
 2026-12-10 13:10:33 | telegram | OK | MATD3 | 1599117 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 1496332324
 2026-12-10 13:10:33 | telegram | OK | MATD3 | 1599117 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
+2026-12-10 18:55:39 | telegram | OK | VIVT3 | 1599252 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 1496332324
+2026-12-10 18:55:39 | telegram | OK | VIVT3 | 1599252 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
