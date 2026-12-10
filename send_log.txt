@@ -735,3 +735,13 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-10 18:55:39 | telegram | OK | VIVT3 | 1599252 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
 2026-12-10 19:10:29 | telegram | OK | VIVT3 | 1599276 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 1496332324
 2026-12-10 19:10:30 | telegram | OK | VIVT3 | 1599276 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
+2026-12-10 21:05:36 | telegram | OK | DASA3 | 1599456 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 1496332324
+2026-12-10 21:05:37 | telegram | OK | DASA3 | 1599456 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
+2026-12-10 21:05:37 | telegram | OK | ONCO3 | 1599448 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 1496332324
+2026-12-10 21:05:38 | telegram | OK | ONCO3 | 1599448 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
+2026-12-10 21:05:38 | telegram | OK | ONCO3 | 1599447 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 1496332324
+2026-12-10 21:05:39 | telegram | OK | ONCO3 | 1599447 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
+2026-12-10 21:05:40 | telegram | OK | HAPV3 | 1599442 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 1496332324
+2026-12-10 21:05:40 | telegram | OK | HAPV3 | 1599442 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
+2026-12-10 21:05:41 | telegram | OK | HAPV3 | 1599437 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 1496332324
+2026-12-10 21:05:42 | telegram | OK | HAPV3 | 1599437 | Valores Mobiliários Negociados e Detidos | Posição Individual - Cia, Controladas e Coligadas | chat 8369248929
