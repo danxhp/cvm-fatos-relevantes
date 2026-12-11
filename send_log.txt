@@ -761,3 +761,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-11 00:25:29 | telegram | OK | HYPE3 | 1599808 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
 2026-12-11 12:40:27 | telegram | OK | HYPE3 | 1599896 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 1496332324
 2026-12-11 12:40:28 | telegram | OK | HYPE3 | 1599896 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
+2026-12-11 13:35:35 | telegram | OK | AFYA | 0001292814-26-005518 | SEC 6-K | 6-K | chat 1496332324
+2026-12-11 13:35:36 | telegram | OK | AFYA | 0001292814-26-005518 | SEC 6-K | 6-K | chat 8369248929
