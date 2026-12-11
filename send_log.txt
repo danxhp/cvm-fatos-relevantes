@@ -753,3 +753,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-10 21:30:32 | telegram | OK | TIMS3 | 1599526 | Valores Mobiliários Negociados e Detidos | Posição Consolidada | chat 8369248929
 2026-12-10 23:35:30 | telegram | OK | RDOR3 | 1599792 | Dados Econômico-Financeiros | S&P - 41ª Emissão de Debêntures da Rede D Or | chat 1496332324
 2026-12-10 23:35:30 | telegram | OK | RDOR3 | 1599792 | Dados Econômico-Financeiros | S&P - 41ª Emissão de Debêntures da Rede D Or | chat 8369248929
+2026-12-11 00:15:37 | telegram | OK | ONCO3 | 1599805 | Comunicado ao Mercado | Comunicado ao Mercado Unimed do Brasil | chat 1496332324
+2026-12-11 00:15:38 | telegram | OK | ONCO3 | 1599805 | Comunicado ao Mercado | Comunicado ao Mercado Unimed do Brasil | chat 8369248929
