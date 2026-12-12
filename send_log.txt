@@ -765,3 +765,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-11 13:35:36 | telegram | OK | AFYA | 0001292814-26-005518 | SEC 6-K | 6-K | chat 8369248929
 2026-12-11 22:30:27 | telegram | OK | ONCO3 | 1600209 | Fato Relevante | Convocação AGE | chat 1496332324
 2026-12-11 22:30:28 | telegram | OK | ONCO3 | 1600209 | Fato Relevante | Convocação AGE | chat 8369248929
+2026-12-12 02:30:33 | telegram | OK | MATD3 | 1600283 | Fato Relevante | Cancelamento de ações em Tesouraria | chat 1496332324
+2026-12-12 02:30:34 | telegram | OK | MATD3 | 1600283 | Fato Relevante | Cancelamento de ações em Tesouraria | chat 8369248929
