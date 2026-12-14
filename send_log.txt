@@ -769,3 +769,7 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-12 02:30:34 | telegram | OK | MATD3 | 1600283 | Fato Relevante | Cancelamento de ações em Tesouraria | chat 8369248929
 2026-12-14 11:40:24 | telegram | OK | YDUQ3 | 1600302 | Aviso aos Acionistas | Pagamento de Dividendos | chat 1496332324
 2026-12-14 11:40:25 | telegram | OK | YDUQ3 | 1600302 | Aviso aos Acionistas | Pagamento de Dividendos | chat 8369248929
+2026-12-14 20:50:25 | telegram | OK | ANIM3 | 1600542 | Comunicado ao Mercado | Participação em live | chat 1496332324
+2026-12-14 20:50:26 | telegram | OK | ANIM3 | 1600542 | Comunicado ao Mercado | Participação em live | chat 8369248929
+2026-12-14 20:50:26 | telegram | OK | ANIM3 | 1600541 | Comunicado ao Mercado | Participação em live | chat 1496332324
+2026-12-14 20:50:26 | telegram | OK | ANIM3 | 1600541 | Comunicado ao Mercado | Participação em live | chat 8369248929
