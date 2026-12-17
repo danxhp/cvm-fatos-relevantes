@@ -795,3 +795,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-16 01:20:24 | telegram | OK | ONCO3 | 1601255 | Aviso aos Acionistas | Convocação AGE Eleição do Conselho de Administração | chat 8369248929
 2026-12-16 22:55:28 | telegram | OK | HAPV3 | 1601686 | Comunicado ao Mercado | Esclarecimentos sobre questionamentos da CVM/B3 | chat 1496332324
 2026-12-16 22:55:28 | telegram | OK | HAPV3 | 1601686 | Comunicado ao Mercado | Esclarecimentos sobre questionamentos da CVM/B3 | chat 8369248929
+2026-12-17 13:00:31 | telegram | OK | DASA3 | 1601821 | Comunicado ao Mercado | Esclarecimentos sobre Notícia | chat 1496332324
+2026-12-17 13:00:32 | telegram | OK | DASA3 | 1601821 | Comunicado ao Mercado | Esclarecimentos sobre Notícia | chat 8369248929
