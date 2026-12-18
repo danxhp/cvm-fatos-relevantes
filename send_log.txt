@@ -797,3 +797,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-16 22:55:28 | telegram | OK | HAPV3 | 1601686 | Comunicado ao Mercado | Esclarecimentos sobre questionamentos da CVM/B3 | chat 8369248929
 2026-12-17 13:00:31 | telegram | OK | DASA3 | 1601821 | Comunicado ao Mercado | Esclarecimentos sobre Notícia | chat 1496332324
 2026-12-17 13:00:32 | telegram | OK | DASA3 | 1601821 | Comunicado ao Mercado | Esclarecimentos sobre Notícia | chat 8369248929
+2026-12-18 21:05:45 | telegram | OK | TIMS3 | 1602620 | Comunicado ao Mercado | Mudança de Auditores Independentes | chat 1496332324
+2026-12-18 21:05:46 | telegram | OK | TIMS3 | 1602620 | Comunicado ao Mercado | Mudança de Auditores Independentes | chat 8369248929
