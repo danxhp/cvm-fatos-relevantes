@@ -799,3 +799,5 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-17 13:00:32 | telegram | OK | DASA3 | 1601821 | Comunicado ao Mercado | Esclarecimentos sobre Notícia | chat 8369248929
 2026-12-18 21:05:45 | telegram | OK | TIMS3 | 1602620 | Comunicado ao Mercado | Mudança de Auditores Independentes | chat 1496332324
 2026-12-18 21:05:46 | telegram | OK | TIMS3 | 1602620 | Comunicado ao Mercado | Mudança de Auditores Independentes | chat 8369248929
+2026-12-18 21:35:28 | telegram | OK | DASA3 | 1602659 | Comunicado ao Mercado | Alteração na Diretoria Estatutária | chat 1496332324
+2026-12-18 21:35:29 | telegram | OK | DASA3 | 1602659 | Comunicado ao Mercado | Alteração na Diretoria Estatutária | chat 8369248929
