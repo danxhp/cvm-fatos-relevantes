@@ -803,3 +803,7 @@ timestamp | canal | status | ticker | protocolo | categoria | assunto | detalhe
 2026-12-18 21:35:29 | telegram | OK | DASA3 | 1602659 | Comunicado ao Mercado | Alteração na Diretoria Estatutária | chat 8369248929
 2026-12-18 21:40:32 | telegram | OK | DASA3 | 1602665 | Comunicado ao Mercado | Resposta à ofício nº 295/2026/CVM/SEP/GEA-2 | chat 1496332324
 2026-12-18 21:40:33 | telegram | OK | DASA3 | 1602665 | Comunicado ao Mercado | Resposta à ofício nº 295/2026/CVM/SEP/GEA-2 | chat 8369248929
+2026-12-18 22:40:34 | telegram | OK | FLRY3 | 1602792 | Fato Relevante | Renúncia de Membro do Conselho de Administração | chat 1496332324
+2026-12-18 22:40:35 | telegram | OK | FLRY3 | 1602792 | Fato Relevante | Renúncia de Membro do Conselho de Administração | chat 8369248929
+2026-12-18 22:40:35 | telegram | OK | ODPV3 | 1602791 | Fato Relevante | Nova composição do Conselho de Administração | chat 1496332324
+2026-12-18 22:40:36 | telegram | OK | ODPV3 | 1602791 | Fato Relevante | Nova composição do Conselho de Administração | chat 8369248929
